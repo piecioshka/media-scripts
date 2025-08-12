@@ -19,16 +19,16 @@ set -gx PATH $HOME/projects/media-scripts/bin/ $PATH
 
 ## Commands
 
-- `flv-to-mp4`: Convert FLV files to MP4 format.
-- `mkv-to-mp4`: Convert MKV files to MP4 format.
-- `mov-to-mp3`: Convert MOV files to MP3 format.
-- `mov-to-mp4`: Convert MOV files to MP4 format.
-- `mp4-to-3gp`: Convert MP4 files to 3GP format.
-- `mp4-to-mov`: Convert MP4 files to MOV format.
-- `mp4-to-mp3`: Convert MP4 files to MP3 format.
-- `resize-pdf:` Resize PDF files to a specified width and height.
-- `svg-to-pdf`: Convert SVG files to PDF format.
-- `svg-to-pdf2`: Convert SVG files to PDF format with a different method.
-- `ts-to-mp4`: Convert TS files to MP4 format.
-- `webm-to-mp3`: Convert WebM files to MP3 format.
-- `webm-to-mp4`: Convert WebM files to MP4 format.
+- [`flv-to-mp4`](bin/flv-to-mp4): Convert FLV files to MP4 format.
+- [`mkv-to-mp4`](bin/mkv-to-mp4): Convert MKV files to MP4 format.
+- [`mov-to-mp3`](bin/mov-to-mp3): Convert MOV files to MP3 format.
+- [`mov-to-mp4`](bin/mov-to-mp4): Convert MOV files to MP4 format.
+- [`mp4-to-3gp`](bin/mp4-to-3gp): Convert MP4 files to 3GP format.
+- [`mp4-to-mov`](bin/mp4-to-mov): Convert MP4 files to MOV format.
+- [`mp4-to-mp3`](bin/mp4-to-mp3): Convert MP4 files to MP3 format.
+- [`resize-pdf`](bin/resize-pdf): Resize PDF files to a specified width and height.
+- [`svg-to-pdf`](bin/svg-to-pdf): Convert SVG files to PDF format.
+- [`svg-to-pdf2`](bin/svg-to-pdf2): Convert SVG files to PDF format with a different method.
+- [`ts-to-mp4`](bin/ts-to-mp4): Convert TS files to MP4 format.
+- [`webm-to-mp3`](bin/webm-to-mp3): Convert WebM files to MP3 format.
+- [`webm-to-mp4`](bin/webm-to-mp4): Convert WebM files to MP4 format.
