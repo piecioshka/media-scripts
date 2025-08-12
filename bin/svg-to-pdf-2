@@ -7,12 +7,14 @@ if ! command -v inkscape &> /dev/null; then
   exit 1
 fi
 
-if [ $# -ne 2 ]; then
-  echo "Usage: $(basename ${0}) <input> <output>"
+if [ $# -lt 1 ] || [ $# -gt 2 ]; then
+  echo "Usage: $(basename ${0}) <input> [<output>]"
   exit 1
 fi
 
-echo "Input: ${1}"
-echo "Output: ${2}"
+output="${2:-${1%.svg}.pdf}"
 
-inkscape --export-filename="${2}" "${1}"
+echo "Input: ${1}"
+echo "Output: ${output}"
+
+inkscape --export-filename="${output}" "${1}"
