@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 if [ $# -ne 4 ]; then
-  echo "Usage: $(basename ${0}) <input> <output> <width> <height>"
+  echo "Usage: $(basename "${0}") <input> <output> <width> <height>"
   exit 1
 fi
 
@@ -18,8 +18,8 @@ gs \
   -dCompatibilityLevel="1.5" -dPDFSETTINGS="/printer" \
   -dColorConversionStrategy=/LeaveColorUnchanged \
   -dSubsetFonts=true -dEmbedAllFonts=true \
-  -dDEVICEWIDTHPOINTS=${3} -dDEVICEHEIGHTPOINTS=${4} \
+  -dDEVICEWIDTHPOINTS="${3}" -dDEVICEHEIGHTPOINTS="${4}" \
   -dAutoRotatePages='/PageByPage' \
   -dFIXEDMEDIA -dPDFFitPage \
-  -sOutputFile=${output} \
-  -f ${1}
+  -sOutputFile="${output}" \
+  -f "${1}"
