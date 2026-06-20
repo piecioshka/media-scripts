@@ -32,3 +32,7 @@ set -gx PATH $HOME/projects/media-scripts/bin/ $PATH
 - [`ts-to-mp4`](bin/ts-to-mp4): Convert TS files to MP4 format.
 - [`webm-to-mp3`](bin/webm-to-mp3): Convert WebM files to MP3 format.
 - [`webm-to-mp4`](bin/webm-to-mp4): Convert WebM files to MP4 format.
+
+## License
+
+[The MIT License](http://piecioshka.mit-license.org) @ 2026
