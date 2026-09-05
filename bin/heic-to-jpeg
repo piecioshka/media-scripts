@@ -1,0 +1,31 @@
+#!/usr/bin/env bash
+
+# sips is built into macOS, nothing to install
+
+if ! command -v sips &> /dev/null; then
+  echo "sips could not be found. It is a built-in macOS tool, so this script works only on macOS."
+  exit 1
+fi
+
+if [ $# -lt 1 ]; then
+  echo "Usage: $(basename "${0}") <input> [<input>...]"
+  exit 1
+fi
+
+status=0
+
+for input in "$@"; do
+  case "${input}" in
+    *.HEIC) output="${input%.HEIC}.JPEG" ;;
+    *) output="${input%.heic}.jpeg" ;;
+  esac
+
+  echo "Input: ${input}"
+  echo "Output: ${output}"
+
+  if ! sips -s format jpeg -s formatOptions 90 "${input}" --out "${output}" > /dev/null; then
+    status=1
+  fi
+done
+
+exit "${status}"

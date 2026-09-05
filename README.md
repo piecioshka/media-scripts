@@ -20,6 +20,7 @@ set -gx PATH $HOME/projects/media-scripts/bin/ $PATH
 ## Commands
 
 - [`flv-to-mp4`](bin/flv-to-mp4): Convert FLV files to MP4 format.
+- [`heic-to-jpeg`](bin/heic-to-jpeg): Convert HEIC photos (e.g. from iPhone) to JPEG format, many files at once.
 - [`mkv-to-mp4`](bin/mkv-to-mp4): Convert MKV files to MP4 format.
 - [`mov-to-mp3`](bin/mov-to-mp3): Convert MOV files to MP3 format.
 - [`mov-to-mp4`](bin/mov-to-mp4): Convert MOV files to MP4 format.
