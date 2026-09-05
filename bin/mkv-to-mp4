@@ -5,7 +5,10 @@ if [ $# -lt 1 ] || [ $# -gt 2 ]; then
   exit 1
 fi
 
-output="${2:-${1%.mkv}.mp4}"
+case "${1}" in
+  *.MKV) output="${2:-${1%.MKV}.MP4}" ;;
+  *) output="${2:-${1%.mkv}.mp4}" ;;
+esac
 
 echo "Input: ${1}"
 echo "Output: ${output}"

@@ -12,7 +12,10 @@ if [ $# -lt 1 ] || [ $# -gt 2 ]; then
   exit 1
 fi
 
-output="${2:-${1%.svg}.pdf}"
+case "${1}" in
+  *.SVG) output="${2:-${1%.SVG}.PDF}" ;;
+  *) output="${2:-${1%.svg}.pdf}" ;;
+esac
 
 echo "Input: ${1}"
 echo "Output: ${output}"
