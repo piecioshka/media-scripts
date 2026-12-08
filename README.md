@@ -25,6 +25,7 @@ set -gx PATH $HOME/projects/media-scripts/bin/ $PATH
 - [`mov-to-mp3`](bin/mov-to-mp3): Convert MOV files to MP3 format.
 - [`mov-to-mp4`](bin/mov-to-mp4): Convert MOV files to MP4 format.
 - [`mp4-to-3gp`](bin/mp4-to-3gp): Convert MP4 files to 3GP format.
+- [`mp4-to-gif`](bin/mp4-to-gif): Convert MP4 files to animated GIF format (optional `FPS` and `WIDTH`).
 - [`mp4-to-mov`](bin/mp4-to-mov): Convert MP4 files to MOV format.
 - [`mp4-to-mp3`](bin/mp4-to-mp3): Convert MP4 files to MP3 format.
 - [`resize-pdf`](bin/resize-pdf): Resize PDF files to a specified width and height.

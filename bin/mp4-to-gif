@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+
+# Optional settings via environment variables:
+#   FPS   - frames per second (default: 15)
+#   WIDTH - output width in pixels, height keeps the aspect ratio (default: 800)
+
+if [ $# -lt 1 ] || [ $# -gt 2 ]; then
+  echo "Usage: [FPS=15] [WIDTH=800] $(basename "${0}") <input> [<output>]"
+  exit 1
+fi
+
+case "${1}" in
+  *.MP4) output="${2:-${1%.MP4}.GIF}" ;;
+  *) output="${2:-${1%.mp4}.gif}" ;;
+esac
+
+fps="${FPS:-15}"
+width="${WIDTH:-800}"
+
+echo "Input: ${1}"
+echo "Output: ${output}"
+
+# Generate an optimal palette and apply it in a single pass for better colors
+ffmpeg -i "${1}" \
+  -vf "fps=${fps},scale=${width}:-1:flags=lanczos,split[a][b];[a]palettegen=stats_mode=diff[p];[b][p]paletteuse=dither=bayer:bayer_scale=5:diff_mode=rectangle" \
+  -loop 0 "${output}"
